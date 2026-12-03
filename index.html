@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Football - Rylee Page</title>
+
+    <style>
+
+        /* GENERAL WEBSITE DESIGN */
+ 
+        body {
+            background-color: #080d18;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* HEADER */
+
+        header {
+            background-color: #05070c;
+            text-align: center;
+            padding: 35px;
+            border-bottom: 3px solid #1677ff;
+        }
+
+        header h1 {
+            color: #1677ff;
+            font-size: 40px;
+            letter-spacing: 3px;
+        }
+
+        header p {
+            color: white;
+            letter-spacing: 2px;
+        }
+
+        /* NAVIGATION BAR */
+
+        nav {
+            background-color: #101a2d;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav button {
+            background: none;
+            border: none;
+            color: white;
+            margin: 10px 20px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        nav button:hover {
+            color: #1677ff;
+        }
+
+        /* MAIN CONTENT */
+
+        main {
+            max-width: 950px;
+            margin: auto;
+            padding: 30px;
+        }
+
+        h2 {
+            color: #2385ff;
+            border-bottom: 2px solid #1677ff;
+            padding-bottom: 10px;
+        }
+
+        p {
+            color: #e4eaf3;
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        /* IMAGES */
+
+        .main-image {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 3px solid #1677ff;
+            margin-top: 15px;
+        }
+
+        /* PAGE DISPLAY */
+
+        .page {
+            display: none;
+        }
+
+        .active {
+            display: block;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background-color: #05070c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-top: 3px solid #1677ff;
+            margin-top: 40px;
+        }
+
+        footer p {
+            font-size: 14px;
+        }
+
+        /* BUTTONS */
+
+        .blue-button {
+            background-color: #1677ff;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .blue-button:hover {
+            background-color: #0052cc;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- WEBSITE HEADER -->
+
+    <header>
+
+        <h1>RYLEE PAGE</h1>
+
+        <p>MY FOOTBALL WEBSITE</p>
+
+    </header>
+
+
+    <!-- NAVIGATION MENU -->
+
+    <nav>
+
+        <button onclick="showPage('home')">HOME</button>
+
+        <button onclick="showPage('about')">ABOUT</button>
+
+        <button onclick="showPage('contact')">CONTACT</button>
+
+    </nav>
+
+
+    <!-- HOME PAGE -->
+
+    <main>
+
+        <section id="home" class="page active">
+
+            <h2>Welcome to My Football Website</h2>
+
+            <img class="main-image"
+            src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?q=80&w=1170&auto=format&fit=crop"
+            alt="Football stadium">
+
+            <h2>About Football</h2>
+
+            <p>
+            Hello my name is Rylee Page and for me personally my view is that, Football is one of the most popular and greatest sports game in the world.
+            It is played by two teams who compete to score goals by
+            getting the ball into the opposite opponent's net. Football requires
+            teamwork, communication, fitness and determination.
+            </p>
+
+            <h2>My Interests in Football</h2>
+
+            <p>
+            I enjoy football because it is exciting, competitive and
+            entertaining. I like learning new skills, watching my favourite players playing in matches
+            and seeing talented / world class players perform at the highest level in world football.
+            </p>
+
+            <h2>Why is Football Important ?</h2>
+
+            <p>
+            Football brings people together and teaches important
+            life skills such as teamwork, leadership, discipline
+            and respect.
+            </p>
+
+        </section>
+
+
+        <!-- ABOUT PAGE -->
+
+        <section id="about" class="page">
+
+            <h2>About Football</h2>
+
+            <img class="main-image"
+            src="https://i.pinimg.com/1200x/53/82/4d/53824dc6cfe59f96866e0dddd72632c2.jpg"
+            alt="Football pitch">
+
+            <h2>What Is Football?</h2>
+
+            <p>
+            Football is a team sport played between two teams
+            of eleven players. The main objective is to score
+            more goals than the opposing team within the match.
+            </p>
+
+            <h2>Rules of Football</h2>
+
+            <p>
+            A standard football match lasts 90 minutes, divided
+            into two 45 minute halves. Players use their feet
+            and other parts of their body, except their hands
+            and arms, to control and move the ball.
+            </p>
+
+            <h2>Skills Needed</h2>
+
+            <p>
+            Football players need speed, strength, teamwork,
+            passing, shooting, dribbling and good communication
+            to perform successfully while also having team culture and Football IQ.
+            </p>
+
+            <h2> The most Famous Football Competitions around the world</h2>
+
+            <p>
+            Some of the biggest football competitions include
+            the FIFA World Cup, UEFA Champions League and
+            the English Premier League. From my view the World Cup and English Premier League are my favourite competitions
+            </p>
+
+        </section>
+
+
+        <!-- CONTACT PAGE -->
+
+        <section id="contact" class="page">
+
+            <h2>Contact Me</h2>
+
+            <p>
+            Thank you for visiting my football website!
+            If you have any questions, feedback or suggestions,
+            you can get in touch by contacting me or using the information below.
+            </p>
+
+            <h2>Contact Information</h2>
+
+            <p><strong>Website Designer /strong> Rylee Page</p>
+
+            <p><strong>Topic:</strong> Football</p>
+
+            <p><strong>Website:</strong> My Football Website</p>
+
+            <h2>Thank You!</h2>
+
+            <p>
+            Thank you for taking the time to explore my website.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- WEBSITE FOOTER -->
+
+    <footer>
+
+        <p>Website designed by: Rylee Page, Colours and fonts designed and created by ChatGPT, 2026</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT FOR PAGE NAVIGATION -->
+
+    <script>
+
+        function showPage(pageName) {
+
+            let pages = document.querySelectorAll(".page");
+
+            pages.forEach(function(page) {
+                page.classList.remove("active");
+            });
+
+            document.getElementById(pageName).classList.add("active");
+
+            window.scrollTo(0, 0);
+
+        }
+
+    </script>
+
+</body>
+
+</html>
